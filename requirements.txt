@@ -1,0 +1,12 @@
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+nltk
+pyspellchecker
+jupyter
+nbconvert
+ipykernel
+pytest
+streamlit
